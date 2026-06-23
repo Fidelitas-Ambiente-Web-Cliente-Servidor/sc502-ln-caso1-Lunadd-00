@@ -1,0 +1,188 @@
+:root {
+  /* ─── Paleta de colores ─────────────────────────
+     TODO: Podés cambiar estos valores para personalizar
+     el tema de tu restaurante
+  ─────────────────────────────────────────────── */
+  --color-primario: #6f4e37; /* Café */
+  --color-secundario: #d4a017; /* Amarillo mostaza */
+  --color-fondo: #f8f3eb; /* Beige claro */
+  --color-texto: #3e2c1c; /* Café oscuro */
+  --color-claro: #ffffff; /* Blanco */
+  --color-reserva-vip: #fff4cc; /* Amarillo muy claro */
+
+  --fuente-titulo: "Bitter", serif;
+  --fuente-cuerpo: "Nunito", sans-serif;
+}
+
+/* ─── RESET Y BASE ─── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fuente-cuerpo);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+/* Para el encabezado */
+
+header {
+  background-color: var(--color-primario);
+  color: white;
+  padding: 40px;
+}
+
+header h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+main {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+/* Tarjetas del menú */
+
+.card-plato {
+  background: var(--color-claro);
+  border-radius: 15px;
+  padding: 20px;
+  border: 2px solid #e8d9b5;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.card-plato:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-plato h3 {
+  font-family: var(--fuente-titulo);
+  color: var(--color-primario);
+  margin-bottom: 15px;
+}
+
+.card-plato p {
+  margin-bottom: 12px;
+}
+
+.card-plato p:nth-of-type(2) {
+  color: var(--color-secundario);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.card-plato span {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--color-secundario);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+}
+
+/* Botones de filtro */
+
+.filtro {
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border: 1px solid var(--color-secundario);
+  color: var(--color-primario);
+  background: transparent;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filtro:hover {
+  background: var(--color-secundario);
+  color: white;
+}
+
+/* Botón de reserva */
+
+#btn-reserva {
+  background-color: var(--color-primario);
+  border: none;
+  color: white;
+}
+
+#btn-reserva:hover {
+  background-color: #5a3d2b; /* un café más oscuro */
+}
+
+/* cuando esté deshabilitado */
+#btn-reserva:disabled {
+  background-color: #c8b8a8;
+  color: #ffffff;
+  cursor: not-allowed;
+}
+
+/* Formulario de reserva */
+
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Tabla de reservas */
+
+table {
+  background: white;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Reservas */
+
+.fila-reserva {
+  transition: 0.2s;
+}
+
+.fila-reserva:hover {
+  background-color: #f2e6d8;
+}
+
+/*Error mensaje*/
+
+.error-campo {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+/* Resumen de la reserva */
+
+.resumen-reservas {
+  background: var(--color-claro);
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
+}
+
+.resumen-reservas h3 {
+  font-family: var(--fuente-titulo);
+  color: var(--color-primario);
+  margin-bottom: 10px;
+}
